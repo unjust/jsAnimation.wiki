@@ -14,3 +14,4 @@ https://www.midi.org/specifications-old/item/table-2-expanded-messages-list-stat
 TR8s doesnt send MIDI with variation change
 MIDI changes with mute
 
+https://forum.processing.org/two/discussion/5305/can-a-gradient-be-applied-to-a-sphere
