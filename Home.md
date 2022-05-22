@@ -1,0 +1,16 @@
+Welcome to the jsAnimation wiki!
+
+Vectors
+
+Vector basics - scalar
+https://www.youtube.com/watch?v=bKEaK7WNLzM&ab_channel=TheCodingTrain
+
+
+MIDI
+
+helpful for animation
+https://www.midi.org/specifications-old/item/table-2-expanded-messages-list-status-bytes
+
+TR8s doesnt send MIDI with variation change
+MIDI changes with mute
+
